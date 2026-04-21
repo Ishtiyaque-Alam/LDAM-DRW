@@ -1,0 +1,8 @@
+torch>=1.12.0
+torchvision>=0.13.0
+numpy
+pandas
+Pillow
+scikit-learn
+tensorboardX
+matplotlib
